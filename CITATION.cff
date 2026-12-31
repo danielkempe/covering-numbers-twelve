@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite this repository."
+title: "Six covering numbers: C(v,k,3) = 12 for (25,14), (29,16), (31,17), (36,20), (40,22) and (42,23)"
+type: software
+authors:
+  - family-names: Kempe
+    given-names: Daniel
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/danielkempe/covering-numbers-twelve"
